@@ -1,5 +1,8 @@
 Welcome to the things-I-learned--today wiki!
 
+Everybody should have fun on Halloween. Here's a list of all the things you need to have a happy, safe, and fun Halloween == [Halloween Decorations](https://theparentvine.com/diy-halloween-decorations.html) - [Halloween Party Recipes](https://theparentvine.com/halloween-recipes.html) -  [DIY Halloween Costume Ideas](https://theparentvine.com/123dress.html) - [Halloween Punch](https://theparentvine.com/mysterypunch.html) - [Savory Pumpkin Seed Recipes](https://theparentvine.com/pumpkinseeds.html)
+
+
 Getting Kids Ready for kindergarten is more complicated than it used to be, there is along list of skills 5 year olds need to [succeed in kindergarten](https://theparentvine.com/kindergarten-ready.html)
 
 ## How to Help Kids Build Self Esteem and Handle Peer Pressure Better
